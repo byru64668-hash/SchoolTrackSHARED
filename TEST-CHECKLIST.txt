@@ -1,0 +1,14 @@
+SCHOOLTRACK SUPABASE TEST CHECKLIST
+1. Add Supabase Project URL and publishable/anon key to supabase-config.js.
+2. Run supabase-setup.sql in Supabase SQL Editor.
+3. Enable Anonymous Sign-Ins.
+4. Create Admin in Authentication > Users and add its UUID to public.admins.
+5. Open app over HTTPS and tap Continue as Guest.
+6. Confirm Guest can view inventory and submit a request.
+7. Confirm Guest cannot add/edit/delete inventory.
+8. Sign in as Admin and confirm inventory can be added/edited/deleted.
+9. Confirm Admin can see and update requests.
+10. Test QR scanner with an item ID QR over HTTPS.
+11. Open on a second device and confirm shared inventory loads after Admin sync.
+
+Live Supabase connection is not tested until the user supplies project URL/key and completes setup.
